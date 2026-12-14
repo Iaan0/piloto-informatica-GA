@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+[Enlace público de Gamma](https://gamma.app/docs/Plan-de-lanzamiento-digital-Chipa-congelada-vksl5v1v21apquk)
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
