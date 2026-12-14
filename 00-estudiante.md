@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
+- **Gonzalez Alegre Ian de Jesús**
+- **Marketing Digital** 
+- **Turno Noche**
 - **Fecha:**
